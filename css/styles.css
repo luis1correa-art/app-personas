@@ -82,7 +82,14 @@ html {
     box-shadow: inset 0 -3px 0 0 #3f51b5;
   }
   
+  /*
   ::placeholder {
     color: grey;
-    opacity: 1;
-  }
+    opacity: 0.5;
+  }*/
+
+  ::placeholder {
+  color: #555;   /* color más oscuro */
+  opacity: 1;    /* evita que se vea transparente */
+}
+  
