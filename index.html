@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Defines the character encoding (supports accents and special characters) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the page responsive on different screen sizes -->
+
+    <title>List of people</title>
+    <!-- Page title shown in the browser tab -->
+
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- External CSS file for page styles -->
+</head>
+
+<body onload="mostrarPersonas()">
+    <!-- Calls the function to display the list of people when the page loads -->
+
+    <div class="contenedor" id="cabecero">
+        <!-- Header container -->
+        <h1>List of people</h1>
+    </div>
+
+    <div class="contenedor">
+        <!-- Container for the people list -->
+        <div class="elemento">
+            <ul id="personas">
+                <!-- The list items (<li>) are dynamically added using JavaScript -->
+            </ul>
+        </div>
+    </div>
+
+    <div class="contenedor">
+        <!-- Container for the form and add button -->
+
+        <div style="text-align: center;">
+            <!-- Button to add a new person -->
+            <button type="button" style="cursor: pointer" onclick="agregarPersona()">
+                +
+            </button>
+        </div>
+
+        <form id="forma">
+            <!-- Form used to enter new person data -->
+
+            <input type="text" id="nombre" placeholder="Nombre"/>
+            <!-- Input field for the person's first name -->
+
+            <input type="text" id="apellido" placeholder="Apellido"/>
+            <!-- Input field for the person's last name -->
+        </form>
+    </div>
+
+    <!-- JavaScript files -->
+    <script src="js/persona.js"></script>
+    <!-- Contains the Persona class definition -->
+
+    <script src="js/app.js"></script>
+    <!-- Contains the application logic (add and display people) -->
+</body>
+</html>
