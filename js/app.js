@@ -5,7 +5,8 @@ const personas = [
     new Persona('Jackeline', 'Valencia'),
     new Persona('Karla', 'Lara'),
     new Persona('Sandra', 'Velandia'),
-];
+    new Persona('Sofia', 'Gomez'),
+    new Persona('Santiago', 'Gomez')];
 
 /**
  * Displays the list of people on the web page.
