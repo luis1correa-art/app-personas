@@ -2,11 +2,10 @@
 
 // Defining an array of Person objects
 const personas = [
-    new Persona('Jackeline', 'Valencia'),
-    new Persona('Karla', 'Lara'),
-    new Persona('Sandra', 'Velandia'),
+    new Persona('Sofia', 'Zamudio'),
+    new Persona('Pedro', 'Velez'),
+    
 ];
-
 /**
  * Displays the list of people on the web page.
  * It iterates over the array of Person objects
